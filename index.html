@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mass Industries Limited - Premium Food Manufacturing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">MASS INDUSTRIES</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#quality" class="nav-link">Quality</a>
+                <a href="#distribution" class="nav-link">Distribution</a>
+                <a href="#sustainability" class="nav-link">Sustainability</a>
+                <a href="#news" class="nav-link">News</a>
+                <a href="#contact" class="nav-link contact-btn">Contact Us</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Delivering <span class="highlight">Quality Food</span> Products You Can Trust</h1>
+            <p>Mass Industries Limited is a leading food manufacturer dedicated to producing premium packaged food products with the highest standards of quality and food safety.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">View Products</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="images">
+            <img src="images/oatt.jpg.jpg" alt="Food Manufacturing">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Mass Industries</h2>
+                    <p>Founded in 1998, Mass Industries Limited has grown into a leading food manufacturer with a commitment to excellence, innovation, and sustainability. Our state-of-the-art facilities and dedicated team ensure that every product meets the highest standards.</p>
+                    
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <h3>Our Mission</h3>
+                            <p>To consistently deliver safe, nutritious, and high-quality food products through sustainable and ethical practices.</p>
+                        </div>
+                        <div class="value-card">
+                            <h3>Our Vision</h3>
+                            <p>To be a global leader in the food industry, setting benchmarks for quality, innovation, and customer satisfaction.</p>
+                        </div>
+                        <div class="value-card">
+                            <h3>Our Values</h3>
+                            <p>Quality, integrity, sustainability, and customer focus drive every decision we make.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About Mass Industries">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <p class="section-subtitle">A diverse range of premium food products crafted with care and quality</p>
+            
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="grains">Grains</button>
+                <button class="filter-btn" data-filter="pasta">Pasta</button>
+                <button class="filter-btn" data-filter="oils">Cooking Oils</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card" data-category="grains">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop" alt="Premium Flour">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grains</span>
+                        <h3>Premium Wheat Flour</h3>
+                        <p>Finely milled, high-quality wheat flour perfect for baking and cooking.</p>
+                        <ul class="product-details">
+                            <li><strong>Ingredients:</strong> 100% Wheat</li>
+                            <li><strong>Packaging:</strong> 1kg, 2kg, 5kg bags</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pasta">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop" alt="Organic Pasta">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Pasta</span>
+                        <h3>Organic Whole Grain Pasta</h3>
+                        <p>Nutritious and delicious pasta made from organic durum wheat.</p>
+                        <ul class="product-details">
+                            <li><strong>Ingredients:</strong> Organic Durum Wheat Semolina</li>
+                            <li><strong>Packaging:</strong> 500g, 1kg boxes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="oils">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&h=300&fit=crop" alt="Vegetable Oil">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cooking Oils</span>
+                        <h3>Premium Vegetable Oil</h3>
+                        <p>Heart-healthy refined vegetable oil for all your cooking needs.</p>
+                        <ul class="product-details">
+                            <li><strong>Ingredients:</strong> 100% Pure Vegetable Oil</li>
+                            <li><strong>Packaging:</strong> 1L, 2L, 5L bottles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="snacks">
+                    <div class="product-image">
+                        <img src="images/cereal.jpg.jpeg" alt="Breakfast Cereals">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Snacks</span>
+                        <h3>Nutritious Breakfast Cereals</h3>
+                        <p>Wholesome breakfast options packed with essential nutrients.</p>
+                        <ul class="product-details">
+                            <li><strong>Ingredients:</strong> Whole Grains, Natural Sweeteners</li>
+                            <li><strong>Packaging:</strong> 400g, 750g boxes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="grains">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&h=300&fit=crop" alt="Premium Spices">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Grains</span>
+                        <h3>Premium Spice Blends</h3>
+                        <p>Carefully selected spices sourced globally for authentic flavors.</p>
+                        <ul class="product-details">
+                            <li><strong>Ingredients:</strong> Natural Spices</li>
+                            <li><strong>Packaging:</strong> 50g, 100g, 250g tins</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pasta">
+                    <div class="product-image">
+                        <img src="images/basmati.jpg.jpg" alt="Rice Products">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Pasta</span>
+                        <h3>Premium Basmati Rice</h3>
+                        <p>Long-grain basmati rice with exceptional aroma and taste.</p>
+                        <ul class="product-details">
+                            <li><strong>Ingredients:</strong> 100% Basmati Rice</li>
+                            <li><strong>Packaging:</strong> 1kg, 2kg, 5kg bags</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing & Quality Section -->
+    <section id="quality" class="quality">
+        <div class="container">
+            <h2 class="section-title">Manufacturing & Quality Assurance</h2>
+            <p class="section-subtitle">World-class facilities and rigorous quality standards</p>
+            
+            <div class="quality-grid">
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Food Safety Standards</h3>
+                    <p>Our facilities comply with ISO 22000, HACCP, and international food safety regulations. Every product undergoes rigorous testing.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certifications</h3>
+                    <p>ISO 22000, HACCP Certified, Halal Certified, and compliant with FDA and EU food safety standards.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Quality Control</h3>
+                    <p>Advanced laboratory testing, microbial analysis, and chemical testing at every production stage.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Modern Facilities</h3>
+                    <p>State-of-the-art manufacturing equipment and climate-controlled production environments.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Trained Personnel</h3>
+                    <p>Our team undergoes continuous training in food safety, hygiene, and quality management.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Cold Chain Management</h3>
+                    <p>Temperature-controlled storage and transportation to maintain product integrity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Distribution & Partners Section -->
+    <section id="distribution" class="distribution">
+        <div class="container">
+            <div class="distribution-content">
+                <div class="distribution-text">
+                    <h2>Become Our Distribution Partner</h2>
+                    <p>We are continuously expanding our global network and seeking reliable partners to distribute our premium food products. Partnering with Mass Industries means gaining access to high-demand products and comprehensive support.</p>
+                    
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Exclusive Regional Opportunities</h4>
+                                <p>Gain exclusive distribution rights in your region</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Marketing Support</h4>
+                                <p>Comprehensive marketing materials and promotional support</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Competitive Pricing</h4>
+                                <p>Preferred pricing and favorable credit terms for partners</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Logistics Support</h4>
+                                <p>Efficient supply chain management and timely delivery</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Become a Partner</a>
+                </div>
+                <div class="distribution-image">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Distribution Network">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section id="sustainability" class="sustainability">
+        <div class="container">
+            <h2 class="section-title">Sustainability & Responsibility</h2>
+            <p class="section-subtitle">Committed to environmental and social responsibility</p>
+            
+            <div class="sustainability-grid">
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainable Sourcing</h3>
+                    <p>We partner with farmers who follow ethical and sustainable agricultural practices, ensuring fair trade and environmental stewardship.</p>
+                </div>
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Water Conservation</h3>
+                    <p>Advanced water recycling and management systems reduce consumption by 40% while maintaining quality standards.</p>
+                </div>
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Renewable Energy</h3>
+                    <p>Solar and wind energy power 60% of our production facilities, reducing carbon footprint significantly.</p>
+                </div>
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Waste Management</h3>
+                    <p>Comprehensive recycling programs and waste reduction initiatives minimize environmental impact.</p>
+                </div>
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Community Involvement</h3>
+                    <p>Active participation in local community development and social responsibility programs.</p>
+                </div>
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Eco-Friendly Packaging</h3>
+                    <p>100% recyclable and biodegradable packaging materials for all our products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Updates Section -->
+    <section id="news" class="news">
+        <div class="container">
+            <h2 class="section-title">News & Updates</h2>
+            <p class="section-subtitle">Latest announcements and industry insights</p>
+            
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop" alt="Product Launch">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">March 5, 2026</span>
+                        <h3>New Premium Product Line Launch</h3>
+                        <p>Mass Industries is excited to announce the launch of our new premium organic product line, meeting the growing demand for healthier food options.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop" alt="Certification">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">February 28, 2026</span>
+                        <h3>ISO 22000 Recertification Achieved</h3>
+                        <p>Our commitment to food safety excellence is reaffirmed with successful recertification of our ISO 22000 food safety management system.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop" alt="Sustainability">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">February 15, 2026</span>
+                        <h3>Renewable Energy Expansion</h3>
+                        <p>Mass Industries expands its renewable energy initiatives with installation of new solar panels, achieving 60% renewable energy usage.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Office Location</h3>
+                        <p>Kpone-freezone<br>Greater-Accra, Ghana</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone Number</h3>
+                        <p>+233 594 331 195<br>+233 267 335 423</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Address</h3>
+                        <a href ="mailto:brightanum10@gmail.com">brightanum10@gmail.com</a>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Business Hours</h3>
+                        <p>Monday - thursday: 7:00 AM - 5:300 PM<br>Friday: 9:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+
+            <!-- WhatsApp Button -->
+            <div class="whatsapp-button">
+                <a href="https://wa.me/0267335423" target="_blank" title="Contact us on WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get the latest updates on our products, industry news, and special offers</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MASS INDUSTRIES</h3>
+                    <p>Leading the way in food manufacturing and supply with quality products and integrity.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#products">Grains & Flour</a></li>
+                        <li><a href="#products">Pasta & Rice</a></li>
+                        <li><a href="#products">Cooking Oils</a></li>
+                        <li><a href="#products">Snacks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bright works. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
